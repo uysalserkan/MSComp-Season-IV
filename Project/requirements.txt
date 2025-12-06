@@ -75,5 +75,5 @@ triton==3.5.0 ; python_version >= "3.10" and python_version < "3.15" and platfor
 typer-slim==0.20.0 ; python_version >= "3.10" and python_version < "3.15"
 typing-extensions==4.15.0 ; python_version >= "3.10" and python_version < "3.15"
 typing-inspection==0.4.2 ; python_version >= "3.10" and python_version < "3.15"
-urllib3==2.5.0 ; python_version >= "3.10" and python_version < "3.15"
+urllib3==2.6.0 ; python_version >= "3.10" and python_version < "3.15"
 yarl==1.22.0 ; python_version >= "3.10" and python_version < "3.15"
