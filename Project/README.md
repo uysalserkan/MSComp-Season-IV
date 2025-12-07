@@ -117,6 +117,21 @@ Resume training from a checkpoint:
 python train.py --resume_from ./checkpoints/best_model.pth
 ```
 
+### Model Evaluation
+
+Evaluate a trained model on the test set with comprehensive metrics (accuracy, precision, recall, F1-score, confusion matrix):
+
+```bash
+python eval.py --checkpoint_path ./checkpoints/best_model.pth
+```
+
+**Evaluation Options:**
+- `--checkpoint_path`: Path to model checkpoint (required)
+- `--model_name`: ViT model name (default: `vit_base_patch16_224`)
+- `--batch_size`: Batch size for evaluation (default: 128)
+- `--save_results`: Save metrics and confusion matrix (default: True)
+- `--output_dir`: Directory to save results (default: `./evaluation_results`)
+
 ### Using the Dataset Loader
 
 You can also use the dataset loader programmatically:
